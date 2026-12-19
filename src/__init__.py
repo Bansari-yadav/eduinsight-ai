@@ -1,0 +1,1 @@
+"""EduInsight AI analysis package."""

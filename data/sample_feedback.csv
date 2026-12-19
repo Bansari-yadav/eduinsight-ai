@@ -1,0 +1,151 @@
+feedback_id,date,school,role,feedback_text
+FB-0001,2026-01-03,Lakeview High,Teacher,"Leadership listens in meetings, but follow-through on decisions is slow."
+FB-0002,2026-01-07,Cedar Grove Elementary,Teacher,The mentoring program for new teachers is supportive and well run.
+FB-0003,2026-01-08,Maple Ridge Middle,Teacher,"The data dashboards are helpful, though entering assessment data takes too much time."
+FB-0004,2026-01-09,Lakeview High,Teacher,I love the peer observation cycle; learning from colleagues is valuable.
+FB-0005,2026-01-11,Northfield Academy,Support Staff,"Our instructional coach gave clear, helpful feedback after the classroom observation."
+FB-0006,2026-01-12,Maple Ridge Middle,Teacher,The updated grading rubric is clear and makes assessment more consistent.
+FB-0007,2026-01-13,Cedar Grove Elementary,Teacher,Family newsletters from the front office are clear and timely.
+FB-0008,2026-01-14,Lakeview High,Instructional Coach,"Our instructional coach gave clear, helpful feedback after the classroom observation."
+FB-0009,2026-01-16,Maple Ridge Middle,Instructional Coach,"Our instructional coach gave clear, helpful feedback after the classroom observation."
+FB-0010,2026-01-17,Maple Ridge Middle,Teacher,The wellness day was a great idea and helped morale across the staff.
+FB-0011,2026-01-18,Maple Ridge Middle,Teacher,The mentoring program for new teachers is supportive and well run.
+FB-0012,2026-01-19,Northfield Academy,Administrator,Testing schedules take away too much instructional time.
+FB-0013,2026-01-20,Northfield Academy,Teacher,Communication about policy changes is often last minute and confusing.
+FB-0014,2026-01-21,Cedar Grove Elementary,Instructional Coach,"Coaching sessions are useful, however they are scheduled during my only planning period."
+FB-0015,2026-01-28,Cedar Grove Elementary,Administrator,"The curriculum is strong, but pacing guides are unrealistic for the time we have."
+FB-0016,2026-02-01,Cedar Grove Elementary,Administrator,The heating in several classrooms is broken and the building feels uncomfortable.
+FB-0017,2026-02-03,Northfield Academy,Teacher,"Students enjoy the new devices, but the Wi-Fi often fails during class."
+FB-0018,2026-02-05,Northfield Academy,Teacher,Could we get a short guide on the new grading software?
+FB-0019,2026-02-07,Northfield Academy,Administrator,The professional development workshop on project-based learning was practical and I used the ideas the next week.
+FB-0020,2026-02-08,Maple Ridge Middle,Instructional Coach,Family newsletters from the front office are clear and timely.
+FB-0021,2026-02-13,Lakeview High,Teacher,Student engagement improved a lot after we started the hands-on science labs.
+FB-0022,2026-02-14,Lakeview High,Instructional Coach,Staff burnout is real; I feel stressed and unsupported at times.
+FB-0023,2026-02-14,Cedar Grove Elementary,Administrator,The workload this quarter is overwhelming and I am staying late most days.
+FB-0024,2026-02-16,Northfield Academy,Teacher,Professional development sessions feel repetitive and not relevant to my subject.
+FB-0025,2026-02-18,Cedar Grove Elementary,Administrator,The wellness day was a great idea and helped morale across the staff.
+FB-0026,2026-02-19,Cedar Grove Elementary,Teacher,"Students enjoy the new devices, but the Wi-Fi often fails during class."
+FB-0027,2026-02-19,Maple Ridge Middle,Teacher,The new reading curriculum materials are well organized and students seem more engaged.
+FB-0028,2026-02-20,Northfield Academy,Administrator,Leadership has been transparent about the schedule changes and I appreciate the communication.
+FB-0029,2026-02-22,Cedar Grove Elementary,Teacher,Student engagement improved a lot after we started the hands-on science labs.
+FB-0030,2026-02-22,Northfield Academy,Support Staff,"Our instructional coach gave clear, helpful feedback after the classroom observation."
+FB-0031,2026-02-23,Northfield Academy,Teacher,"Wi-Fi in the east wing is unreliable and the laptops are slow, which disrupts lessons."
+FB-0032,2026-02-23,Lakeview High,Support Staff,Technology support resolved my projector issue quickly and was friendly.
+FB-0033,2026-02-24,Cedar Grove Elementary,Support Staff,Communication about policy changes is often last minute and confusing.
+FB-0034,2026-02-25,Northfield Academy,Teacher,It would help to have a shared calendar for school-wide events.
+FB-0035,2026-02-25,Cedar Grove Elementary,Support Staff,Professional development sessions feel repetitive and not relevant to my subject.
+FB-0036,2026-02-26,Northfield Academy,Teacher,"The curriculum is strong, but pacing guides are unrealistic for the time we have."
+FB-0037,2026-02-28,Maple Ridge Middle,Teacher,Could we get a short guide on the new grading software?
+FB-0038,2026-03-01,Lakeview High,Teacher,Professional development sessions feel repetitive and not relevant to my subject.
+FB-0039,2026-03-02,Maple Ridge Middle,Support Staff,Too many meetings leave little time for lesson planning and grading.
+FB-0040,2026-03-03,Maple Ridge Middle,Teacher,The updated grading rubric is clear and makes assessment more consistent.
+FB-0041,2026-03-03,Cedar Grove Elementary,Teacher,Professional development sessions feel repetitive and not relevant to my subject.
+FB-0042,2026-03-04,Cedar Grove Elementary,Support Staff,Family newsletters from the front office are clear and timely.
+FB-0043,2026-03-04,Lakeview High,Instructional Coach,The updated grading rubric is clear and makes assessment more consistent.
+FB-0044,2026-03-06,Lakeview High,Teacher,Leadership has been transparent about the schedule changes and I appreciate the communication.
+FB-0045,2026-03-07,Northfield Academy,Instructional Coach,It would help to have a shared calendar for school-wide events.
+FB-0046,2026-03-08,Lakeview High,Teacher,"Our instructional coach gave clear, helpful feedback after the classroom observation."
+FB-0047,2026-03-08,Lakeview High,Support Staff,"The curriculum is strong, but pacing guides are unrealistic for the time we have."
+FB-0048,2026-03-11,Lakeview High,Instructional Coach,"Our instructional coach gave clear, helpful feedback after the classroom observation."
+FB-0049,2026-03-14,Northfield Academy,Support Staff,"Leadership listens in meetings, but follow-through on decisions is slow."
+FB-0050,2026-03-15,Lakeview High,Instructional Coach,Too many meetings leave little time for lesson planning and grading.
+FB-0051,2026-03-16,Maple Ridge Middle,Teacher,The professional development workshop on project-based learning was practical and I used the ideas the next week.
+FB-0052,2026-03-18,Northfield Academy,Teacher,Suggest adding an optional PD track for technology integration.
+FB-0053,2026-03-21,Lakeview High,Support Staff,It would help to have a shared calendar for school-wide events.
+FB-0054,2026-03-21,Northfield Academy,Teacher,Could we get a short guide on the new grading software?
+FB-0055,2026-03-22,Lakeview High,Instructional Coach,Leadership has been transparent about the schedule changes and I appreciate the communication.
+FB-0056,2026-03-23,Northfield Academy,Teacher,Too many meetings leave little time for lesson planning and grading.
+FB-0057,2026-03-23,Lakeview High,Teacher,"The curriculum is strong, but pacing guides are unrealistic for the time we have."
+FB-0058,2026-03-25,Lakeview High,Support Staff,Please share the agenda for staff meetings a few days in advance.
+FB-0059,2026-03-26,Maple Ridge Middle,Instructional Coach,Professional development sessions feel repetitive and not relevant to my subject.
+FB-0060,2026-03-26,Lakeview High,Teacher,The new learning platform is difficult to use and training was not adequate.
+FB-0061,2026-03-27,Cedar Grove Elementary,Teacher,Suggest adding an optional PD track for technology integration.
+FB-0062,2026-04-02,Lakeview High,Teacher,Leadership has been transparent about the schedule changes and I appreciate the communication.
+FB-0063,2026-04-03,Cedar Grove Elementary,Administrator,Too many meetings leave little time for lesson planning and grading.
+FB-0064,2026-04-03,Cedar Grove Elementary,Teacher,"Leadership listens in meetings, but follow-through on decisions is slow."
+FB-0065,2026-04-05,Cedar Grove Elementary,Teacher,Suggest adding an optional PD track for technology integration.
+FB-0066,2026-04-05,Cedar Grove Elementary,Teacher,The mentoring program for new teachers is supportive and well run.
+FB-0067,2026-04-09,Lakeview High,Support Staff,The updated grading rubric is clear and makes assessment more consistent.
+FB-0068,2026-04-09,Northfield Academy,Instructional Coach,"Wi-Fi in the east wing is unreliable and the laptops are slow, which disrupts lessons."
+FB-0069,2026-04-09,Cedar Grove Elementary,Teacher,The workload this quarter is overwhelming and I am staying late most days.
+FB-0070,2026-04-11,Cedar Grove Elementary,Teacher,The wellness day was a great idea and helped morale across the staff.
+FB-0071,2026-04-13,Cedar Grove Elementary,Teacher,"Our instructional coach gave clear, helpful feedback after the classroom observation."
+FB-0072,2026-04-14,Cedar Grove Elementary,Teacher,Collaboration time with my grade-level team has been excellent this semester.
+FB-0073,2026-04-14,Maple Ridge Middle,Teacher,"The data dashboards are helpful, though entering assessment data takes too much time."
+FB-0074,2026-04-15,Lakeview High,Administrator,Testing schedules take away too much instructional time.
+FB-0075,2026-04-15,Cedar Grove Elementary,Teacher,Staff burnout is real; I feel stressed and unsupported at times.
+FB-0076,2026-04-16,Northfield Academy,Teacher,Please share the agenda for staff meetings a few days in advance.
+FB-0077,2026-04-17,Maple Ridge Middle,Instructional Coach,Testing schedules take away too much instructional time.
+FB-0078,2026-04-17,Cedar Grove Elementary,Instructional Coach,Collaboration time keeps getting cancelled for coverage duties.
+FB-0079,2026-04-18,Lakeview High,Support Staff,Suggest adding an optional PD track for technology integration.
+FB-0080,2026-04-18,Cedar Grove Elementary,Support Staff,I love the peer observation cycle; learning from colleagues is valuable.
+FB-0081,2026-04-18,Cedar Grove Elementary,Support Staff,The professional development workshop on project-based learning was practical and I used the ideas the next week.
+FB-0082,2026-04-18,Maple Ridge Middle,Teacher,Classroom behavior issues are increasing and we need more consistent support from administration.
+FB-0083,2026-04-21,Maple Ridge Middle,Teacher,The new reading curriculum materials are well organized and students seem more engaged.
+FB-0084,2026-04-22,Maple Ridge Middle,Administrator,The updated grading rubric is clear and makes assessment more consistent.
+FB-0085,2026-04-22,Cedar Grove Elementary,Support Staff,Collaboration time keeps getting cancelled for coverage duties.
+FB-0086,2026-04-22,Cedar Grove Elementary,Instructional Coach,The heating in several classrooms is broken and the building feels uncomfortable.
+FB-0087,2026-04-26,Northfield Academy,Administrator,Technology support resolved my projector issue quickly and was friendly.
+FB-0088,2026-04-27,Cedar Grove Elementary,Teacher,Classroom behavior issues are increasing and we need more consistent support from administration.
+FB-0089,2026-05-02,Lakeview High,Teacher,Too many meetings leave little time for lesson planning and grading.
+FB-0090,2026-05-02,Maple Ridge Middle,Teacher,"Leadership listens in meetings, but follow-through on decisions is slow."
+FB-0091,2026-05-03,Lakeview High,Teacher,Collaboration time with my grade-level team has been excellent this semester.
+FB-0092,2026-05-04,Cedar Grove Elementary,Administrator,Testing schedules take away too much instructional time.
+FB-0093,2026-05-04,Northfield Academy,Teacher,"Students enjoy the new devices, but the Wi-Fi often fails during class."
+FB-0094,2026-05-05,Maple Ridge Middle,Instructional Coach,The wellness day was a great idea and helped morale across the staff.
+FB-0095,2026-05-06,Cedar Grove Elementary,Instructional Coach,"The curriculum is strong, but pacing guides are unrealistic for the time we have."
+FB-0096,2026-05-07,Maple Ridge Middle,Teacher,Please share the agenda for staff meetings a few days in advance.
+FB-0097,2026-05-07,Cedar Grove Elementary,Administrator,The workload this quarter is overwhelming and I am staying late most days.
+FB-0098,2026-05-07,Northfield Academy,Support Staff,We lack enough textbooks and supplies for every student in my classes.
+FB-0099,2026-05-08,Lakeview High,Instructional Coach,Collaboration time with my grade-level team has been excellent this semester.
+FB-0100,2026-05-08,Lakeview High,Teacher,Professional development sessions feel repetitive and not relevant to my subject.
+FB-0101,2026-05-09,Lakeview High,Administrator,I love the peer observation cycle; learning from colleagues is valuable.
+FB-0102,2026-05-11,Lakeview High,Teacher,The workload this quarter is overwhelming and I am staying late most days.
+FB-0103,2026-05-11,Northfield Academy,Support Staff,The heating in several classrooms is broken and the building feels uncomfortable.
+FB-0104,2026-05-13,Cedar Grove Elementary,Teacher,Collaboration time with my grade-level team has been excellent this semester.
+FB-0105,2026-05-14,Lakeview High,Support Staff,It would help to have a shared calendar for school-wide events.
+FB-0106,2026-05-16,Lakeview High,Support Staff,Professional development sessions feel repetitive and not relevant to my subject.
+FB-0107,2026-05-17,Lakeview High,Teacher,Classroom behavior issues are increasing and we need more consistent support from administration.
+FB-0108,2026-05-18,Cedar Grove Elementary,Instructional Coach,It would help to have a shared calendar for school-wide events.
+FB-0109,2026-05-18,Northfield Academy,Instructional Coach,Classroom behavior issues are increasing and we need more consistent support from administration.
+FB-0110,2026-05-19,Lakeview High,Instructional Coach,Collaboration time with my grade-level team has been excellent this semester.
+FB-0111,2026-05-19,Maple Ridge Middle,Teacher,I love the peer observation cycle; learning from colleagues is valuable.
+FB-0112,2026-05-19,Cedar Grove Elementary,Teacher,"Leadership listens in meetings, but follow-through on decisions is slow."
+FB-0113,2026-05-21,Maple Ridge Middle,Teacher,Leadership has been transparent about the schedule changes and I appreciate the communication.
+FB-0114,2026-05-22,Maple Ridge Middle,Teacher,The workload this quarter is overwhelming and I am staying late most days.
+FB-0115,2026-05-24,Northfield Academy,Teacher,"Leadership listens in meetings, but follow-through on decisions is slow."
+FB-0116,2026-05-25,Lakeview High,Teacher,Could we get a short guide on the new grading software?
+FB-0117,2026-05-25,Northfield Academy,Instructional Coach,"Our instructional coach gave clear, helpful feedback after the classroom observation."
+FB-0118,2026-05-26,Maple Ridge Middle,Teacher,"Coaching sessions are useful, however they are scheduled during my only planning period."
+FB-0119,2026-05-26,Lakeview High,Support Staff,Please share the agenda for staff meetings a few days in advance.
+FB-0120,2026-05-28,Maple Ridge Middle,Instructional Coach,Student engagement improved a lot after we started the hands-on science labs.
+FB-0121,2026-06-03,Maple Ridge Middle,Instructional Coach,Testing schedules take away too much instructional time.
+FB-0122,2026-06-03,Cedar Grove Elementary,Instructional Coach,Professional development sessions feel repetitive and not relevant to my subject.
+FB-0123,2026-06-04,Northfield Academy,Teacher,Professional development sessions feel repetitive and not relevant to my subject.
+FB-0124,2026-06-05,Cedar Grove Elementary,Teacher,The mentoring program for new teachers is supportive and well run.
+FB-0125,2026-06-06,Cedar Grove Elementary,Administrator,Please share the agenda for staff meetings a few days in advance.
+FB-0126,2026-06-06,Northfield Academy,Teacher,"Coaching sessions are useful, however they are scheduled during my only planning period."
+FB-0127,2026-06-06,Maple Ridge Middle,Teacher,Communication about policy changes is often last minute and confusing.
+FB-0128,2026-06-08,Cedar Grove Elementary,Teacher,The new learning platform is difficult to use and training was not adequate.
+FB-0129,2026-06-09,Cedar Grove Elementary,Support Staff,Leadership has been transparent about the schedule changes and I appreciate the communication.
+FB-0130,2026-06-10,Northfield Academy,Instructional Coach,The professional development workshop on project-based learning was practical and I used the ideas the next week.
+FB-0131,2026-06-11,Maple Ridge Middle,Teacher,The workload this quarter is overwhelming and I am staying late most days.
+FB-0132,2026-06-12,Lakeview High,Support Staff,The new reading curriculum materials are well organized and students seem more engaged.
+FB-0133,2026-06-13,Maple Ridge Middle,Administrator,I love the peer observation cycle; learning from colleagues is valuable.
+FB-0134,2026-06-13,Cedar Grove Elementary,Teacher,"Leadership listens in meetings, but follow-through on decisions is slow."
+FB-0135,2026-06-17,Northfield Academy,Support Staff,Classroom behavior issues are increasing and we need more consistent support from administration.
+FB-0136,2026-06-18,Lakeview High,Support Staff,"Leadership listens in meetings, but follow-through on decisions is slow."
+FB-0137,2026-06-19,Cedar Grove Elementary,Teacher,The workload this quarter is overwhelming and I am staying late most days.
+FB-0138,2026-06-19,Lakeview High,Administrator,I love the peer observation cycle; learning from colleagues is valuable.
+FB-0139,2026-06-19,Lakeview High,Support Staff,"Students enjoy the new devices, but the Wi-Fi often fails during class."
+FB-0140,2026-06-19,Northfield Academy,Teacher,Professional development sessions feel repetitive and not relevant to my subject.
+FB-0141,2026-06-20,Cedar Grove Elementary,Administrator,We lack enough textbooks and supplies for every student in my classes.
+FB-0142,2026-06-23,Lakeview High,Administrator,Leadership has been transparent about the schedule changes and I appreciate the communication.
+FB-0143,2026-06-24,Northfield Academy,Administrator,Communication about policy changes is often last minute and confusing.
+FB-0144,2026-06-24,Cedar Grove Elementary,Administrator,The professional development workshop on project-based learning was practical and I used the ideas the next week.
+FB-0145,2026-06-24,Lakeview High,Teacher,"Students enjoy the new devices, but the Wi-Fi often fails during class."
+FB-0146,2026-06-25,Maple Ridge Middle,Teacher,Testing schedules take away too much instructional time.
+FB-0147,2026-06-26,Lakeview High,Instructional Coach,The wellness day was a great idea and helped morale across the staff.
+FB-0148,2026-06-27,Cedar Grove Elementary,Teacher,Collaboration time keeps getting cancelled for coverage duties.
+FB-0149,2026-06-28,Maple Ridge Middle,Support Staff,Communication about policy changes is often last minute and confusing.
+FB-0150,2026-06-28,Maple Ridge Middle,Instructional Coach,The professional development workshop on project-based learning was practical and I used the ideas the next week.
